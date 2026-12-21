@@ -28,12 +28,12 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
-  font-family:
-    "Inter", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji",
-    sans-serif;
+  font-family: "DM Sans", sans-serif;
   background-color: var(--page-bg);
   color: var(--text-color);
   transition:
