@@ -31,7 +31,9 @@ html {
 }
 
 body {
-  font-family: "DM Sans", sans-serif;
+  font-family:
+    "Inter", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji",
+    sans-serif;
   background-color: var(--page-bg);
   color: var(--text-color);
   transition:
